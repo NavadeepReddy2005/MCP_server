@@ -1,0 +1,8 @@
+fastmcp
+langchain-mcp-adapters
+langchain
+langgraph
+
+langchain-groq
+mcp == 1.30.0
+python-dotenv
